@@ -3,7 +3,7 @@
     "0101": {
       "holdfile": 3,
       "instructor": "Maria Bustamante",
-      "open": 18,
+      "open": 17,
       "total": 40,
       "waitlist": 0
     },
@@ -12,26 +12,26 @@
       "instructor": "David Kass",
       "open": 0,
       "total": 40,
-      "waitlist": 32
+      "waitlist": 33
     },
     "0301": {
       "holdfile": 2,
       "instructor": "David Kass",
       "open": 0,
       "total": 40,
-      "waitlist": 31
+      "waitlist": 32
     },
     "0401": {
       "holdfile": 2,
       "instructor": "David Kass",
       "open": 0,
       "total": 40,
-      "waitlist": 30
+      "waitlist": 31
     },
     "0501": {
       "holdfile": 3,
       "instructor": "Maria Bustamante",
-      "open": 5,
+      "open": 4,
       "total": 40,
       "waitlist": 0
     }
@@ -42,28 +42,28 @@
       "instructor": "Shrihari Santosh",
       "open": 0,
       "total": 45,
-      "waitlist": 18
+      "waitlist": 19
     },
     "0201": {
       "holdfile": 0,
       "instructor": "Shrihari Santosh",
       "open": 0,
       "total": 45,
-      "waitlist": 15
+      "waitlist": 16
     },
     "0301": {
       "holdfile": 1,
       "instructor": "Shrihari Santosh",
       "open": 0,
       "total": 45,
-      "waitlist": 15
+      "waitlist": 16
     },
     "0401": {
       "holdfile": 0,
       "instructor": "Terrence O'Brien",
       "open": 0,
       "total": 49,
-      "waitlist": 62
+      "waitlist": 63
     }
   },
   "BMGT442": {
@@ -111,21 +111,21 @@
       "instructor": "Terrence O'Brien",
       "open": 0,
       "total": 49,
-      "waitlist": 76
+      "waitlist": 77
     },
     "0201": {
       "holdfile": 1,
       "instructor": "Terrence O'Brien",
       "open": 0,
       "total": 49,
-      "waitlist": 68
+      "waitlist": 69
     },
     "0301": {
       "holdfile": 2,
       "instructor": "Terrence O'Brien",
       "open": 0,
       "total": 49,
-      "waitlist": 67
+      "waitlist": 68
     }
   },
   "BMGT445": {
@@ -134,7 +134,7 @@
       "instructor": "Agustin Hurtado",
       "open": 0,
       "total": 49,
-      "waitlist": 41
+      "waitlist": 40
     },
     "0201": {
       "holdfile": null,
@@ -155,7 +155,7 @@
     "0101": {
       "holdfile": null,
       "instructor": "Michael Padhi",
-      "open": 9,
+      "open": 8,
       "total": 50,
       "waitlist": null
     }
@@ -180,7 +180,7 @@
       "instructor": "George Gao",
       "open": 0,
       "total": 49,
-      "waitlist": 46
+      "waitlist": 45
     }
   },
   "BMGT449F": {
