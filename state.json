@@ -26,12 +26,12 @@
       "instructor": "David Kass",
       "open": 0,
       "total": 40,
-      "waitlist": 29
+      "waitlist": 30
     },
     "0501": {
       "holdfile": 3,
       "instructor": "Maria Bustamante",
-      "open": 6,
+      "open": 5,
       "total": 40,
       "waitlist": 0
     }
@@ -41,29 +41,29 @@
       "holdfile": 0,
       "instructor": "Shrihari Santosh",
       "open": 0,
-      "total": 40,
-      "waitlist": 28
+      "total": 45,
+      "waitlist": 18
     },
     "0201": {
       "holdfile": 0,
       "instructor": "Shrihari Santosh",
       "open": 0,
-      "total": 40,
-      "waitlist": 23
+      "total": 45,
+      "waitlist": 15
     },
     "0301": {
       "holdfile": 1,
       "instructor": "Shrihari Santosh",
       "open": 0,
-      "total": 40,
-      "waitlist": 20
+      "total": 45,
+      "waitlist": 15
     },
     "0401": {
       "holdfile": 0,
       "instructor": "Terrence O'Brien",
       "open": 0,
-      "total": 40,
-      "waitlist": 77
+      "total": 49,
+      "waitlist": 62
     }
   },
   "BMGT442": {
@@ -71,8 +71,8 @@
       "holdfile": null,
       "instructor": "Shrihari Santosh",
       "open": 0,
-      "total": 40,
-      "waitlist": 36
+      "total": 49,
+      "waitlist": 27
     }
   },
   "BMGT443": {
@@ -80,29 +80,29 @@
       "holdfile": 1,
       "instructor": "Oya Altinkilic",
       "open": 0,
-      "total": 40,
-      "waitlist": 13
+      "total": 49,
+      "waitlist": 0
     },
     "0201": {
       "holdfile": 1,
       "instructor": "Oya Altinkilic",
-      "open": 0,
-      "total": 40,
-      "waitlist": 13
+      "open": 1,
+      "total": 49,
+      "waitlist": 0
     },
     "0301": {
       "holdfile": 0,
       "instructor": "Oya Altinkilic",
-      "open": 0,
-      "total": 40,
-      "waitlist": 12
+      "open": 4,
+      "total": 49,
+      "waitlist": 0
     },
     "0401": {
       "holdfile": 0,
       "instructor": "Oya Altinkilic",
-      "open": 0,
-      "total": 40,
-      "waitlist": 7
+      "open": 8,
+      "total": 49,
+      "waitlist": 0
     }
   },
   "BMGT444": {
@@ -110,22 +110,22 @@
       "holdfile": 2,
       "instructor": "Terrence O'Brien",
       "open": 0,
-      "total": 40,
-      "waitlist": 88
+      "total": 49,
+      "waitlist": 76
     },
     "0201": {
       "holdfile": 1,
       "instructor": "Terrence O'Brien",
       "open": 0,
-      "total": 40,
-      "waitlist": 84
+      "total": 49,
+      "waitlist": 68
     },
     "0301": {
       "holdfile": 2,
       "instructor": "Terrence O'Brien",
       "open": 0,
-      "total": 40,
-      "waitlist": 79
+      "total": 49,
+      "waitlist": 67
     }
   },
   "BMGT445": {
@@ -133,22 +133,22 @@
       "holdfile": null,
       "instructor": "Agustin Hurtado",
       "open": 0,
-      "total": 40,
-      "waitlist": 57
+      "total": 49,
+      "waitlist": 41
     },
     "0201": {
       "holdfile": null,
       "instructor": "Agustin Hurtado",
       "open": 0,
-      "total": 40,
-      "waitlist": 54
+      "total": 49,
+      "waitlist": 36
     },
     "0301": {
       "holdfile": null,
       "instructor": "Agustin Hurtado",
       "open": 0,
-      "total": 40,
-      "waitlist": 52
+      "total": 49,
+      "waitlist": 42
     }
   },
   "BMGT445F": {
@@ -165,22 +165,22 @@
       "holdfile": 1,
       "instructor": "George Gao",
       "open": 0,
-      "total": 40,
-      "waitlist": 55
+      "total": 49,
+      "waitlist": 41
     },
     "0201": {
       "holdfile": 2,
       "instructor": "Mengdi Zhong",
       "open": 0,
-      "total": 40,
-      "waitlist": 43
+      "total": 49,
+      "waitlist": 25
     },
     "0301": {
       "holdfile": 1,
       "instructor": "George Gao",
       "open": 0,
-      "total": 40,
-      "waitlist": 61
+      "total": 49,
+      "waitlist": 46
     }
   },
   "BMGT449F": {
