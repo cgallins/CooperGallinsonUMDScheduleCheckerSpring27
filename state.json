@@ -134,14 +134,14 @@
       "instructor": "Agustin Hurtado",
       "open": 0,
       "total": 49,
-      "waitlist": 40
+      "waitlist": 39
     },
     "0201": {
       "holdfile": null,
       "instructor": "Agustin Hurtado",
       "open": 0,
       "total": 49,
-      "waitlist": 36
+      "waitlist": 35
     },
     "0301": {
       "holdfile": null,
@@ -166,21 +166,21 @@
       "instructor": "George Gao",
       "open": 0,
       "total": 49,
-      "waitlist": 41
+      "waitlist": 40
     },
     "0201": {
       "holdfile": 2,
       "instructor": "Mengdi Zhong",
       "open": 0,
       "total": 49,
-      "waitlist": 25
+      "waitlist": 24
     },
     "0301": {
       "holdfile": 1,
       "instructor": "George Gao",
       "open": 0,
       "total": 49,
-      "waitlist": 46
+      "waitlist": 45
     }
   },
   "BMGT449F": {
