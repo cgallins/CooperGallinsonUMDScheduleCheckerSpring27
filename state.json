@@ -3,7 +3,7 @@
     "0101": {
       "holdfile": 3,
       "instructor": "Maria Bustamante",
-      "open": 17,
+      "open": 16,
       "total": 40,
       "waitlist": 0
     },
@@ -173,14 +173,14 @@
       "instructor": "Mengdi Zhong",
       "open": 0,
       "total": 49,
-      "waitlist": 24
+      "waitlist": 23
     },
     "0301": {
       "holdfile": 1,
       "instructor": "George Gao",
       "open": 0,
       "total": 49,
-      "waitlist": 46
+      "waitlist": 45
     }
   },
   "BMGT449F": {
