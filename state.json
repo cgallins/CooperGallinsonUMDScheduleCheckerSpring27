@@ -12,21 +12,21 @@
       "instructor": "David Kass",
       "open": 0,
       "total": 40,
-      "waitlist": 33
+      "waitlist": 32
     },
     "0301": {
       "holdfile": 2,
       "instructor": "David Kass",
       "open": 0,
       "total": 40,
-      "waitlist": 32
+      "waitlist": 31
     },
     "0401": {
       "holdfile": 2,
       "instructor": "David Kass",
       "open": 0,
       "total": 40,
-      "waitlist": 31
+      "waitlist": 29
     },
     "0501": {
       "holdfile": 3,
@@ -72,7 +72,7 @@
       "instructor": "Shrihari Santosh",
       "open": 0,
       "total": 49,
-      "waitlist": 27
+      "waitlist": 28
     }
   },
   "BMGT443": {
@@ -180,7 +180,7 @@
       "instructor": "George Gao",
       "open": 0,
       "total": 49,
-      "waitlist": 45
+      "waitlist": 46
     }
   },
   "BMGT449F": {
