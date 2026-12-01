@@ -42,28 +42,28 @@
       "instructor": "Shrihari Santosh",
       "open": 0,
       "total": 45,
-      "waitlist": 17
+      "waitlist": 16
     },
     "0201": {
       "holdfile": 0,
       "instructor": "Shrihari Santosh",
       "open": 0,
       "total": 45,
-      "waitlist": 15
+      "waitlist": 14
     },
     "0301": {
       "holdfile": 1,
       "instructor": "Shrihari Santosh",
       "open": 0,
       "total": 45,
-      "waitlist": 16
+      "waitlist": 15
     },
     "0401": {
       "holdfile": 0,
       "instructor": "Terrence O'Brien",
       "open": 0,
       "total": 49,
-      "waitlist": 63
+      "waitlist": 62
     }
   },
   "BMGT442": {
@@ -86,7 +86,7 @@
     "0201": {
       "holdfile": 1,
       "instructor": "Oya Altinkilic",
-      "open": 2,
+      "open": 3,
       "total": 49,
       "waitlist": 0
     },
@@ -141,7 +141,7 @@
       "instructor": "Agustin Hurtado",
       "open": 0,
       "total": 49,
-      "waitlist": 34
+      "waitlist": 33
     },
     "0301": {
       "holdfile": null,
