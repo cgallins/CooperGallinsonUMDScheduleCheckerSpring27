@@ -21,7 +21,7 @@ jobs:
         env:
           TERM_ID: "202701"
           SEARCH: "BMGT44"
-          COURSES: "BMGT441"   # only alert on these courses
+          COURSES: "BMGT441-0401"   # only alert on these courses
           NTFY_TOPIC: ${{ secrets.NTFY_TOPIC }}
       - name: Save state
         if: always()
