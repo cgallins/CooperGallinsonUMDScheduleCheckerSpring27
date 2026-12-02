@@ -23,7 +23,10 @@ from bs4 import BeautifulSoup
 
 TERM = os.environ.get("TERM_ID", "202701")
 SEARCH = os.environ.get("SEARCH", "BMGT44")
-COURSES = {c.strip().upper() for c in os.environ.get("COURSES", "").split(",") if c.strip()}
+_ITEMS = {c.strip().upper() for c in os.environ.get("COURSES", "").split(",") if c.strip()}
+# Entries can be a whole course ("BMGT441") or one section ("BMGT441-0401")
+COURSES = {c for c in _ITEMS if "-" not in c}
+SECTIONS = {tuple(c.split("-", 1)) for c in _ITEMS if "-" in c}
 TOPIC = os.environ.get("NTFY_TOPIC", "")
 STATE_FILE = Path("state.json")
 BASE = "https://app.testudo.umd.edu/soc"
@@ -114,14 +117,18 @@ def notify(title, msg):
 
 
 def watched(course):
-    return not COURSES or course in COURSES
+    return not _ITEMS or course in COURSES or any(c == course for c, _ in SECTIONS)
+
+
+def section_watched(course, sid):
+    return not _ITEMS or course in COURSES or (course, sid) in SECTIONS
 
 
 def main():
     new = snapshot()
     if not STATE_FILE.exists():
         STATE_FILE.write_text(json.dumps(new, indent=2, sort_keys=True))
-        n = sum(len(s) for c, s in new.items() if watched(c))
+        n = sum(1 for c, s in new.items() for sid in s if section_watched(c, sid))
         notify("Testudo watcher running", f"Baseline saved: {n} sections across "
                f"{len([c for c in new if watched(c)])} courses.")
         return
@@ -135,6 +142,8 @@ def main():
             alerts.append(f"New course listed: {course} ({len(sections)} sections)")
             continue
         for sid, s in sections.items():
+            if not section_watched(course, sid):
+                continue
             o = old[course].get(sid)
             if o is None:
                 alerts.append(f"{course}-{sid} NEW section added "
