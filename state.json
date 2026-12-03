@@ -63,7 +63,7 @@
       "instructor": "Terrence O'Brien",
       "open": 0,
       "total": 49,
-      "waitlist": 61
+      "waitlist": 62
     }
   },
   "BMGT442": {
@@ -86,7 +86,7 @@
     "0201": {
       "holdfile": 1,
       "instructor": "Oya Altinkilic",
-      "open": 2,
+      "open": 3,
       "total": 49,
       "waitlist": 0
     },
@@ -134,7 +134,7 @@
       "instructor": "Agustin Hurtado",
       "open": 0,
       "total": 49,
-      "waitlist": 36
+      "waitlist": 37
     },
     "0201": {
       "holdfile": null,
@@ -148,7 +148,7 @@
       "instructor": "Agustin Hurtado",
       "open": 0,
       "total": 49,
-      "waitlist": 41
+      "waitlist": 42
     }
   },
   "BMGT445F": {
@@ -166,21 +166,21 @@
       "instructor": "George Gao",
       "open": 0,
       "total": 49,
-      "waitlist": 39
+      "waitlist": 40
     },
     "0201": {
       "holdfile": 2,
       "instructor": "Mengdi Zhong",
       "open": 0,
       "total": 49,
-      "waitlist": 23
+      "waitlist": 24
     },
     "0301": {
       "holdfile": 1,
       "instructor": "George Gao",
       "open": 0,
       "total": 49,
-      "waitlist": 43
+      "waitlist": 44
     }
   },
   "BMGT449F": {
