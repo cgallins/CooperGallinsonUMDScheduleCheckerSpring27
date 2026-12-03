@@ -3,7 +3,7 @@
     "0101": {
       "holdfile": 3,
       "instructor": "Maria Bustamante",
-      "open": 16,
+      "open": 15,
       "total": 40,
       "waitlist": 0
     },
@@ -72,7 +72,7 @@
       "instructor": "Shrihari Santosh",
       "open": 0,
       "total": 49,
-      "waitlist": 27
+      "waitlist": 26
     }
   },
   "BMGT443": {
