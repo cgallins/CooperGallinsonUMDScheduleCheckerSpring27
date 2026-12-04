@@ -3,7 +3,7 @@
     "0101": {
       "holdfile": 3,
       "instructor": "Maria Bustamante",
-      "open": 15,
+      "open": 16,
       "total": 40,
       "waitlist": 0
     },
@@ -26,7 +26,7 @@
       "instructor": "David Kass",
       "open": 0,
       "total": 40,
-      "waitlist": 29
+      "waitlist": 28
     },
     "0501": {
       "holdfile": 3,
@@ -49,7 +49,7 @@
       "instructor": "Shrihari Santosh",
       "open": 0,
       "total": 45,
-      "waitlist": 14
+      "waitlist": 13
     },
     "0301": {
       "holdfile": 1,
@@ -72,7 +72,7 @@
       "instructor": "Shrihari Santosh",
       "open": 0,
       "total": 49,
-      "waitlist": 27
+      "waitlist": 26
     }
   },
   "BMGT443": {
