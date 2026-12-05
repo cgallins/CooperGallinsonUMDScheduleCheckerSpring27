@@ -72,7 +72,7 @@
       "instructor": "Shrihari Santosh",
       "open": 0,
       "total": 49,
-      "waitlist": 26
+      "waitlist": 25
     }
   },
   "BMGT443": {
@@ -111,21 +111,21 @@
       "instructor": "Terrence O'Brien",
       "open": 0,
       "total": 49,
-      "waitlist": 77
+      "waitlist": 76
     },
     "0201": {
       "holdfile": 1,
       "instructor": "Terrence O'Brien",
       "open": 0,
       "total": 49,
-      "waitlist": 70
+      "waitlist": 69
     },
     "0301": {
       "holdfile": 2,
       "instructor": "Terrence O'Brien",
       "open": 0,
       "total": 49,
-      "waitlist": 67
+      "waitlist": 66
     }
   },
   "BMGT445": {
