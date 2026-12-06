@@ -63,7 +63,7 @@
       "instructor": "Terrence O'Brien",
       "open": 0,
       "total": 49,
-      "waitlist": 60
+      "waitlist": 61
     }
   },
   "BMGT442": {
@@ -93,7 +93,7 @@
     "0301": {
       "holdfile": 0,
       "instructor": "Oya Altinkilic",
-      "open": 4,
+      "open": 3,
       "total": 49,
       "waitlist": 0
     },
@@ -111,7 +111,7 @@
       "instructor": "Terrence O'Brien",
       "open": 0,
       "total": 49,
-      "waitlist": 76
+      "waitlist": 75
     },
     "0201": {
       "holdfile": 1,
