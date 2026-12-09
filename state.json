@@ -81,19 +81,19 @@
       "instructor": "Oya Altinkilic",
       "open": 0,
       "total": 49,
-      "waitlist": 1
+      "waitlist": 0
     },
     "0201": {
       "holdfile": 1,
       "instructor": "Oya Altinkilic",
-      "open": 1,
+      "open": 0,
       "total": 49,
       "waitlist": 0
     },
     "0301": {
       "holdfile": 0,
       "instructor": "Oya Altinkilic",
-      "open": 3,
+      "open": 0,
       "total": 49,
       "waitlist": 0
     },
@@ -125,7 +125,7 @@
       "instructor": "Terrence O'Brien",
       "open": 0,
       "total": 49,
-      "waitlist": 66
+      "waitlist": 67
     }
   },
   "BMGT445": {
@@ -134,7 +134,7 @@
       "instructor": "Agustin Hurtado",
       "open": 0,
       "total": 49,
-      "waitlist": 34
+      "waitlist": 33
     },
     "0201": {
       "holdfile": null,
@@ -173,7 +173,7 @@
       "instructor": "Mengdi Zhong",
       "open": 0,
       "total": 49,
-      "waitlist": 23
+      "waitlist": 22
     },
     "0301": {
       "holdfile": 1,
