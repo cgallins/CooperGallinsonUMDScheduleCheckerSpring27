@@ -49,14 +49,14 @@
       "instructor": "Shrihari Santosh",
       "open": 0,
       "total": 45,
-      "waitlist": 11
+      "waitlist": 12
     },
     "0301": {
       "holdfile": 1,
       "instructor": "Shrihari Santosh",
       "open": 0,
       "total": 45,
-      "waitlist": 10
+      "waitlist": 11
     },
     "0401": {
       "holdfile": 0,
@@ -72,7 +72,7 @@
       "instructor": "Shrihari Santosh",
       "open": 0,
       "total": 49,
-      "waitlist": 24
+      "waitlist": 26
     }
   },
   "BMGT443": {
@@ -100,7 +100,7 @@
     "0401": {
       "holdfile": 0,
       "instructor": "Oya Altinkilic",
-      "open": 8,
+      "open": 7,
       "total": 49,
       "waitlist": 0
     }
@@ -111,21 +111,21 @@
       "instructor": "Terrence O'Brien",
       "open": 0,
       "total": 49,
-      "waitlist": 75
+      "waitlist": 76
     },
     "0201": {
       "holdfile": 1,
       "instructor": "Terrence O'Brien",
       "open": 0,
       "total": 49,
-      "waitlist": 69
+      "waitlist": 70
     },
     "0301": {
       "holdfile": 2,
       "instructor": "Terrence O'Brien",
       "open": 0,
       "total": 49,
-      "waitlist": 67
+      "waitlist": 68
     }
   },
   "BMGT445": {
@@ -148,7 +148,7 @@
       "instructor": "Ping McLemore",
       "open": 0,
       "total": 49,
-      "waitlist": 40
+      "waitlist": 39
     }
   },
   "BMGT445F": {
@@ -166,7 +166,7 @@
       "instructor": "George Gao",
       "open": 0,
       "total": 49,
-      "waitlist": 39
+      "waitlist": 40
     },
     "0201": {
       "holdfile": 2,
@@ -180,7 +180,7 @@
       "instructor": "George Gao",
       "open": 0,
       "total": 49,
-      "waitlist": 40
+      "waitlist": 39
     }
   },
   "BMGT449F": {
