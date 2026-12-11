@@ -183,6 +183,15 @@
       "waitlist": 39
     }
   },
+  "BMGT448Z": {
+    "0101": {
+      "holdfile": null,
+      "instructor": "Instructor: TBA",
+      "open": 20,
+      "total": 20,
+      "waitlist": null
+    }
+  },
   "BMGT449F": {
     "0101": {
       "holdfile": null,
