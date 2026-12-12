@@ -1,7 +1,7 @@
 {
   "BMGT440": {
     "0101": {
-      "holdfile": 3,
+      "holdfile": 2,
       "instructor": "Maria Bustamante",
       "open": 21,
       "total": 45,
@@ -29,9 +29,9 @@
       "waitlist": 21
     },
     "0501": {
-      "holdfile": 3,
+      "holdfile": 2,
       "instructor": "Maria Bustamante",
-      "open": 6,
+      "open": 5,
       "total": 45,
       "waitlist": 0
     }
@@ -100,7 +100,7 @@
     "0401": {
       "holdfile": 0,
       "instructor": "Oya Altinkilic",
-      "open": 6,
+      "open": 5,
       "total": 49,
       "waitlist": 0
     }
