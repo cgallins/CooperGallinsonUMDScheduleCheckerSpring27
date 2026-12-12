@@ -3,36 +3,36 @@
     "0101": {
       "holdfile": 3,
       "instructor": "Maria Bustamante",
-      "open": 16,
-      "total": 40,
+      "open": 21,
+      "total": 45,
       "waitlist": 0
     },
     "0201": {
       "holdfile": 3,
       "instructor": "David Kass",
       "open": 0,
-      "total": 40,
-      "waitlist": 33
+      "total": 45,
+      "waitlist": 24
     },
     "0301": {
       "holdfile": 2,
       "instructor": "David Kass",
       "open": 0,
-      "total": 40,
-      "waitlist": 31
+      "total": 45,
+      "waitlist": 24
     },
     "0401": {
       "holdfile": 2,
       "instructor": "David Kass",
       "open": 0,
-      "total": 40,
-      "waitlist": 29
+      "total": 45,
+      "waitlist": 21
     },
     "0501": {
       "holdfile": 3,
       "instructor": "Maria Bustamante",
-      "open": 2,
-      "total": 40,
+      "open": 6,
+      "total": 45,
       "waitlist": 0
     }
   },
@@ -49,14 +49,14 @@
       "instructor": "Shrihari Santosh",
       "open": 0,
       "total": 45,
-      "waitlist": 12
+      "waitlist": 11
     },
     "0301": {
       "holdfile": 1,
       "instructor": "Shrihari Santosh",
       "open": 0,
       "total": 45,
-      "waitlist": 11
+      "waitlist": 10
     },
     "0401": {
       "holdfile": 0,
@@ -100,7 +100,7 @@
     "0401": {
       "holdfile": 0,
       "instructor": "Oya Altinkilic",
-      "open": 7,
+      "open": 6,
       "total": 49,
       "waitlist": 0
     }
@@ -187,7 +187,7 @@
     "0101": {
       "holdfile": null,
       "instructor": "Instructor: TBA",
-      "open": 20,
+      "open": 18,
       "total": 20,
       "waitlist": null
     }
