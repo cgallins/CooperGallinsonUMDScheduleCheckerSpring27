@@ -63,7 +63,7 @@
       "instructor": "Terrence O'Brien",
       "open": 0,
       "total": 52,
-      "waitlist": 54
+      "waitlist": 53
     }
   },
   "BMGT442": {
@@ -72,14 +72,14 @@
       "instructor": "Shrihari Santosh",
       "open": 0,
       "total": 52,
-      "waitlist": 22
+      "waitlist": 21
     }
   },
   "BMGT443": {
     "0101": {
       "holdfile": 1,
       "instructor": "Oya Altinkilic",
-      "open": 3,
+      "open": 4,
       "total": 52,
       "waitlist": 0
     },
@@ -98,7 +98,7 @@
       "waitlist": 0
     },
     "0401": {
-      "holdfile": 0,
+      "holdfile": 1,
       "instructor": "Oya Altinkilic",
       "open": 8,
       "total": 52,
@@ -111,21 +111,21 @@
       "instructor": "Terrence O'Brien",
       "open": 0,
       "total": 52,
-      "waitlist": 68
+      "waitlist": 66
     },
     "0201": {
       "holdfile": 1,
       "instructor": "Terrence O'Brien",
       "open": 0,
       "total": 52,
-      "waitlist": 64
+      "waitlist": 62
     },
     "0301": {
       "holdfile": 2,
       "instructor": "Terrence O'Brien",
       "open": 0,
       "total": 52,
-      "waitlist": 65
+      "waitlist": 64
     }
   },
   "BMGT445": {
@@ -187,7 +187,7 @@
     "0101": {
       "holdfile": null,
       "instructor": "Instructor: TBA",
-      "open": 17,
+      "open": 15,
       "total": 20,
       "waitlist": null
     }
