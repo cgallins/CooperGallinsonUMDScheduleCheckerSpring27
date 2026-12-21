@@ -79,14 +79,14 @@
     "0101": {
       "holdfile": 1,
       "instructor": "Oya Altinkilic",
-      "open": 4,
+      "open": 3,
       "total": 52,
       "waitlist": 0
     },
     "0201": {
       "holdfile": 1,
       "instructor": "Oya Altinkilic",
-      "open": 3,
+      "open": 2,
       "total": 52,
       "waitlist": 0
     },
@@ -100,7 +100,7 @@
     "0401": {
       "holdfile": 1,
       "instructor": "Oya Altinkilic",
-      "open": 8,
+      "open": 7,
       "total": 52,
       "waitlist": 0
     }
@@ -118,14 +118,14 @@
       "instructor": "Terrence O'Brien",
       "open": 0,
       "total": 52,
-      "waitlist": 60
+      "waitlist": 61
     },
     "0301": {
       "holdfile": 2,
       "instructor": "Terrence O'Brien",
       "open": 0,
       "total": 52,
-      "waitlist": 63
+      "waitlist": 64
     }
   },
   "BMGT445": {
