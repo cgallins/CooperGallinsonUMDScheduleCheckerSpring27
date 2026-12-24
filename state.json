@@ -3,7 +3,7 @@
     "0101": {
       "holdfile": 2,
       "instructor": "Maria Bustamante",
-      "open": 21,
+      "open": 22,
       "total": 45,
       "waitlist": 0
     },
@@ -12,21 +12,21 @@
       "instructor": "David Kass",
       "open": 0,
       "total": 45,
-      "waitlist": 25
+      "waitlist": 23
     },
     "0301": {
       "holdfile": 2,
       "instructor": "David Kass",
       "open": 0,
       "total": 45,
-      "waitlist": 23
+      "waitlist": 22
     },
     "0401": {
       "holdfile": 2,
       "instructor": "David Kass",
       "open": 0,
       "total": 45,
-      "waitlist": 21
+      "waitlist": 20
     },
     "0501": {
       "holdfile": 2,
@@ -63,7 +63,7 @@
       "instructor": "Terrence O'Brien",
       "open": 0,
       "total": 52,
-      "waitlist": 51
+      "waitlist": 50
     }
   },
   "BMGT442": {
