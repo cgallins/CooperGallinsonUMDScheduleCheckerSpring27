@@ -79,7 +79,7 @@
     "0101": {
       "holdfile": 1,
       "instructor": "Oya Altinkilic",
-      "open": 1,
+      "open": 0,
       "total": 52,
       "waitlist": 0
     },
@@ -162,7 +162,7 @@
   },
   "BMGT446": {
     "0101": {
-      "holdfile": 1,
+      "holdfile": 2,
       "instructor": "George Gao",
       "open": 0,
       "total": 52,
